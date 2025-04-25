@@ -28,3 +28,4 @@ Welcome to the weatherApp wiki!
 * Ionic Framework
 * OpenWeatherMap API
 
+**PLEASE NOTE node.js MUST BE INSTALLED**
