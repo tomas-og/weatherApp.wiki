@@ -28,5 +28,9 @@
 
   Note make sure you have node.js installed.
 
+### Technologies Used
+*HTML, CSS, JavaScript
+*Ionic Framework
+*OpenWeatherMap API
 
 
