@@ -11,7 +11,7 @@ Welcome to the weatherApp wiki!
 * code . (to open visual studio code)
 * ionic serve (to start up the program).
 
-## ****What can you do on the Weather App
+## **What can you do on the Weather App**
 * Use the search bar and enter any city you would like to see the weather for. You can only see the
   weather in citys and only search for citys because of
   the API's limits.
@@ -22,3 +22,9 @@ Welcome to the weatherApp wiki!
 * When you click on the settings icon in the top right you will open the settings menu. Inside this
   menu there is a toggle between light and dark mode and this will simply change the background image
   to a darker version and will change the boxes to a darker theme
+
+### Technologies Used
+* HTML, CSS, JavaScript
+* Ionic Framework
+* OpenWeatherMap API
+
