@@ -10,8 +10,9 @@
 4. git checkout master
 5. git pull origin master
 6. code . (to open visual studio code)
-7. ionic serve (to start up the program).
-8. Open http://localhost:8000/ in your browser
+7. install: npm install @capacitor/geolocation
+8. ionic serve (to start up the program).
+9. Open http://localhost:8000/ in your browser
 
 ## What can you do on the Weather App
 
@@ -27,6 +28,9 @@
   to a darker version and will change the elements to a darker theme
 
   Note make sure you have node.js installed.
+  
+
+
 
 ### Technologies Used
 * HTML, CSS, JavaScript
