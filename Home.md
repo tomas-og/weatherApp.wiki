@@ -1,6 +1,6 @@
 Welcome to the weatherApp wiki!
 
-**## # How to install
+## **How to install**
 * Firstly you will have to make sure that you have ionic installed on you machine. (npm install -g @ionic/cli).
 ### How to pull the project from the GitHub
 * git clone https://github.com/tomas-og/weatherApp.git
