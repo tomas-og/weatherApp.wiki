@@ -11,6 +11,7 @@
 5. git pull origin master
 6. code . (to open visual studio code)
 7. ionic serve (to start up the program).
+8. Open http://localhost:8000/ in your browser
 
 ## What can you do on the Weather App
 
